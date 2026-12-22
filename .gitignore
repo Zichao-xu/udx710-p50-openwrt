@@ -1,0 +1,6 @@
+stock/
+backup/
+*.bin
+*.img
+*_key
+*_key.pub
